@@ -1,3 +1,13 @@
+- name: Bizu e eFix
+  kind: Programa de verão · 1565
+  summary: Ajudo na parte técnica do Bizu, bot de WhatsApp para quem pega ônibus no Rio, e da eFix, fintech que leva a renda fixa brasileira para a blockchain.
+  url: /projetos.html#programa-1565
+  action: Conhecer os projetos
+- name: koé
+  kind: Builders Day · 2026
+  summary: Fiz o modelo que prevê a chegada dos ônibus. Em teste local com GPS gravado, 84% das previsões erraram por no máximo 2 minutos.
+  url: /projetos.html#koe
+  action: Conhecer o koé
 - name: Pactua
   kind: Hackathon VX · 2026
   summary: Desenvolvi o modelo bayesiano que estima aceite e pagamento das propostas; nossa equipe conquistou o 3º lugar geral no Hackathon VX.
